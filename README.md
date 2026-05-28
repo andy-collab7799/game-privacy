@@ -7,7 +7,7 @@
 | 页面 | URL |
 |------|-----|
 | 首页 | https://andy-collab7799.github.io/game-privacy/ |
-| **用户隐私协议（全文）** | https://andy-collab7799.github.io/game-privacy/privacy.html |
+| **用户隐私政策（全文）** | https://andy-collab7799.github.io/game-privacy/privacy.html |
 
 `terms.html`、`privacy_policy.html` 仅作旧链接跳转至 `privacy.html`。
 

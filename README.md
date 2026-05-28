@@ -1,28 +1,14 @@
-# 游戏展示网站
+# game-privacy — 猫岛工作室 GitHub Pages
 
-基于 GitHub Pages 的游戏展示与隐私政策页面。
+漫漫仙途隐私政策与用户协议静态站，与游戏内 `data/user_privacy_policy.txt` 同步。
 
-## 结构
+## 在线地址
 
-```
-├── index.html          # 游戏主页
-├── privacy.html        # 隐私政策页
-├── assets/
-│   ├── css/style.css   # 样式
-│   └── js/main.js      # 脚本
-└── README.md
-```
+| 页面 | URL |
+|------|-----|
+| 首页 | https://andy-collab7799.github.io/game-privacy/ |
+| **用户隐私政策（完整）** | https://andy-collab7799.github.io/game-privacy/privacy.html |
+| 用户服务条款（第一部分摘要） | https://andy-collab7799.github.io/game-privacy/terms.html |
+| 兼容跳转 | https://andy-collab7799.github.io/game-privacy/privacy_policy.html |
 
-## 部署（GitHub Pages）
-
-1. 在 GitHub 创建仓库
-2. 推送代码：
-   ```bash
-   git init
-   git add .
-   git commit -m "初始化游戏展示网站"
-   git remote add origin https://github.com/你的用户名/仓库名.git
-   git push -u origin main
-   ```
-3. 仓库 Settings → Pages → Source 选 "Deploy from a branch" → 选 `main` 分支 → `/ (root)` → Save
-4. 等待 1-2 分钟，访问 `https://你的用户名.github.io/仓库名/`
+更新日期：2026-05-27
